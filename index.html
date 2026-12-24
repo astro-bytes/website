@@ -105,6 +105,11 @@ nav ul{display:flex;flex-wrap:wrap;gap:0 24px}
 .pot{font:700 58px/1 Unbounded,sans-serif;font-variant-numeric:tabular-nums}.tbl p{margin:8px auto 0;min-height:3.1em}.tbl .row{justify-content:center;margin-top:12px}
 .tbl button:disabled{opacity:.45;cursor:not-allowed}.tbl small{display:block;margin-top:16px;font-size:15px}
 </style>
+<section class="band" id="games" style="padding-bottom:clamp(40px,5vw,64px)"><div class="w">
+<h2>Game night helpers</h2>
+<p class="lead">You bring the friends, cards and dice. These nine handle the passing, seating and scoring, right in the browser, with nothing to install and no accounts.</p>
+</div></section>
+
 <section class="band" id="bank"><div class="w g">
 <div class="tbl" aria-label="Playable round of Bank">
 <div class="dice" aria-hidden="true"><div class="die"></div><div class="die"></div></div>
@@ -135,7 +140,7 @@ nav ul{display:flex;flex-wrap:wrap;gap:0 24px}
 </div></section>
 
 <style>
-#games{background:#0a2a2b;color:#fff}
+#games,#more-games{background:#0a2a2b;color:#fff}
 .gm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
 .gm li:first-child{grid-column:span 2}
 .gm a{display:flex;flex-direction:column;gap:18px;height:100%;padding:24px;border-radius:22px;text-decoration:none;color:#fff}
@@ -147,9 +152,8 @@ nav ul{display:flex;flex-wrap:wrap;gap:0 24px}
 @media(max-width:1000px){.gm{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.gm{grid-template-columns:minmax(0,1fr);gap:12px}.gm li:first-child{grid-column:auto}.gm a{flex-direction:row;padding:18px}.gm svg{width:64px;height:64px}}
 </style>
-<section class="band" id="games"><div class="w">
-<h2>Game night helpers</h2>
-<p class="lead">You bring the friends, cards and dice. These handle the passing, seating and scoring, right in the browser, with nothing to install and no accounts.</p>
+<section class="band" id="more-games"><div class="w">
+<h2>Seven more helpers</h2>
 <ul class="gm">
 <li><a href="https://astro-bytes.github.io/sketchy-business/" style="background:#333b47"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="96" fill="#333b47"/><g transform="translate(2 18) scale(.93)"><g stroke="#1b2027" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
 <rect x="96" y="112" width="286" height="318" rx="24" fill="#fff"/>
@@ -176,7 +180,7 @@ nav ul{display:flex;flex-wrap:wrap;gap:0 24px}
 <li><a href="https://astro-bytes.github.io/just-a-phase/" style="background:#2c3073"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="96" fill="#2c3073"/><g transform="translate(41 36) scale(.86)"><g transform="translate(146 276) rotate(-14)"><rect x="-82" y="-122" width="164" height="244" rx="26" fill="#fff" stroke="#15173a" stroke-width="12"/><circle r="50" fill="#25285f"/><path d="M0 -50 A50 50 0 0 1 0 50 A66 66 0 0 0 0 -50Z" fill="#ffdf7e"/></g><g transform="translate(366 276) rotate(14)"><rect x="-82" y="-122" width="164" height="244" rx="26" fill="#fff" stroke="#15173a" stroke-width="12"/><circle r="50" fill="#25285f"/><path d="M0 -50 A50 50 0 1 1 0 50 A50 50 0 1 1 0 -50Z" fill="#ffdf7e"/></g><g transform="translate(256 248) rotate(0)"><rect x="-82" y="-122" width="164" height="244" rx="26" fill="#fff" stroke="#15173a" stroke-width="12"/><circle r="50" fill="#25285f"/><path d="M0 -50 A50 50 0 0 1 0 50Z" fill="#ffdf7e"/></g></g></svg><span><b>Just a Phase</b><span>Tracks who’s on which phase, and adds up the cards left behind.</span><i>Play</i></span></a></li>
 <li><a href="https://astro-bytes.github.io/hearts/" style="background:#17623f"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="96" fill="#17623f"/><g><g transform="translate(168 268) rotate(-14)"><rect x="-96" y="-136" width="192" height="272" rx="28" fill="#fff" stroke="#0a2f1e" stroke-width="12"/><path d="M-62 -92 c-9 11 -20 17 -20 29 c0 10 12 14 18 7 c0 8 -3 11 -7 14 h18 c-4 -3 -7 -6 -7 -14 c6 7 18 3 18 -7 c0 -12 -11 -18 -20 -29Z" fill="#0a2f1e"/></g><g transform="translate(300 262) rotate(8)"><rect x="-96" y="-136" width="192" height="272" rx="28" fill="#fff" stroke="#0a2f1e" stroke-width="12"/><path d="M0 74 C-30 44 -72 14 -72 -24 A36 36 0 0 1 0 -40 A36 36 0 0 1 72 -24 C72 14 30 44 0 74Z" fill="#d7263d" stroke="#0a2f1e" stroke-width="10" stroke-linejoin="round"/></g></g></svg><span><b>Hearts</b><span>Shows who to pass to, and checks that every hand adds up.</span><i>Play</i></span></a></li>
 </ul>
-<p style="margin-top:32px">All seven run on one shared core I built: the host’s phone runs the game, and everyone else’s phone connects straight to it.</p>
+<p style="margin-top:32px">These seven run on one shared core I built: the host’s phone runs the game, and everyone else’s phone connects straight to it.</p>
 <div class="row"><a class="btn" href="https://github.com/astro-bytes">See the code</a></div>
 <p style="font-size:14px;color:#c9dedb;max-width:80ch">Unofficial. Track Record, Roll Call, Just a Phase and Sketchy Business aren’t affiliated with or endorsed by the makers of Ticket to Ride, Yahtzee, Phase 10 or Telestrations.</p>
 </div></section>
