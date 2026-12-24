@@ -1,6 +1,6 @@
 # Astrobytes website
 
-The source for [astrobytes.dev](https://www.astrobytes.dev), Porter McGary's portfolio.
+The source for [astrobytes.me](https://astrobytes.me), Porter McGary's portfolio.
 
 It is one static page with no build step. Open `index.html` in a browser to see it, or host the folder on any static site such as GitHub Pages.
 
