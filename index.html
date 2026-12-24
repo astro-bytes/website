@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astrobytes</title>
+<meta name="description" content="Porter McGary builds mobile apps, games and developer tools. See the projects, how he works with AI agents, and how to build something together.">
+<meta property="og:title" content="Astrobytes: apps, games and tools by Porter McGary">
+<meta property="og:description" content="Projects, open source, and how I ship with AI agents. Open to contract work and collaborators.">
+<meta property="og:url" content="https://www.astrobytes.dev/"><meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://www.astrobytes.dev/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f3d3e">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sky:#0f3d3e;--ink:light-dark(#0f3d3e,#f3faf7);--paper:light-dark(#fff,#071d1e);--line:light-dark(#0f3d3e33,#f3faf733);--star:#d6f2e6;--sun:#f4d35e;--night:#0a2a2b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Instrument Sans",sans-serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:19px;font-weight:600;line-height:1.25}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}ul,ol{list-style:none;margin:0;padding:0}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+section{padding-block:clamp(64px,9vw,116px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:99px;border:2px solid currentColor;background:none;color:inherit;font:600 16px/1.2 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.hot{background:var(--sun);border-color:var(--sun);color:var(--night)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{--ink:#fff;color:#fff;background:var(--sky);padding:0 0 clamp(32px,5vw,64px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:8px 28px;flex-wrap:wrap;padding-block:18px}
+nav a{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+nav a:hover{text-decoration:underline}
+.brand{font-family:Unbounded,sans-serif;font-weight:700;font-size:18px;gap:10px}.brand svg{width:46px}
+nav ul{display:flex;flex-wrap:wrap;gap:0 24px}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(33px,4.5vw,52px);line-height:1.08}
+.hero p{font-size:19px;margin:22px 0 28px;max-width:44ch}
+#sky{width:100%;height:auto;display:block;overflow:visible}
+#sky text{font:600 25px "Instrument Sans",sans-serif;fill:var(--ink);text-anchor:middle}
+#sky a:hover text,#sky a:focus-visible text{text-decoration:underline}
+#sky .o{fill:none;stroke:var(--ink);stroke-opacity:.38;stroke-width:2}
+#sky .s{fill:var(--star)}
+@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr);gap:20px}nav ul{gap:0 18px}nav ul a{font-size:15px}#sky{max-width:560px;margin:auto}}
+</style>
+<header class="hero"><div class="w">
+<nav aria-label="Main"><a class="brand" href="#top" id="top"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="nv" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><rect x="19" y="27" width="62" height="42" rx="20" fill="#000"/></mask><mask id="nh" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="50" cy="47" r="42.500" fill="#000"/></mask></defs><g fill="#ffffff"><g mask="url(#nh)"><rect x="1" y="34" width="24" height="26" rx="7"/><rect x="75" y="34" width="24" height="26" rx="7"/><rect x="25" y="80" width="50" height="16" rx="6"/></g><circle cx="50" cy="47" r="39" mask="url(#nv)"/></g><path d="M35 39L45 48L35 57M54 58H66" fill="none" stroke="#f4d35e" stroke-width="7.500" stroke-linecap="round" stroke-linejoin="round"/></svg>Astrobytes</a>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#strengths">Strengths</a></li><li><a href="#agents">Agents</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<div class="hg"><div>
+<h1>I build apps, games and tools. Come build with me.</h1>
+<p>I’m Porter McGary, a software engineer working in mobile, web and open source, with AI agents doing real work beside me. I’m open to collaborators and contract projects.</p>
+<div class="row"><a class="btn hot" href="#contact">Start a project</a><a class="btn" href="#join">Build with me</a></div>
+</div>
+<svg id="sky" viewBox="0 0 700 735" role="group" aria-label="Six projects drawn as planets orbiting a sun">
+<g class="s"><circle cx="60" cy="90" r="4"/><circle cx="180" cy="40" r="3"/><circle cx="640" cy="60" r="5"/><circle cx="668" cy="330" r="3"/><circle cx="30" cy="330" r="4"/><circle cx="610" cy="640" r="4"/><circle cx="240" cy="690" r="3"/><circle cx="455" cy="395" r="3"/><circle cx="395" cy="175" r="3"/><path d="M150 85l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM560 585l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/></g>
+<circle class="o" cx="350" cy="350" r="155"/><circle class="o" cx="350" cy="350" r="225"/><circle class="o" cx="350" cy="350" r="290"/>
+<circle cx="350" cy="350" r="66" fill="#f4d35e"/><circle cx="350" cy="350" r="48" fill="#f8e08c"/><circle cx="341" cy="339" r="28" fill="#fff0ba"/>
+<a href="#astroject" class="pl" data-r="155" data-a="250" data-w="60"><g transform="translate(297 204)"><circle r="30" fill="#ffc23d"/><path d="M-27 -13A30 30 0 0 1 27 -13Q0 -4 -27 -13" fill="#ffd97f"/><ellipse rx="50" ry="13" fill="none" stroke="var(--ink)" stroke-width="6" transform="rotate(-18)"/><path d="M-29 6A30 30 0 0 1 29 -8" fill="#ffc23d"/><text y="62">Astroject</text></g></a>
+<a href="#bank" class="pl" data-r="225" data-a="70" data-w="34"><g transform="translate(427 561)"><circle r="46" fill="#a8142a"/><rect x="-23" y="-23" width="46" height="46" rx="10" fill="#fff" transform="rotate(-12)"/><g fill="#2b0409" transform="rotate(-12)"><circle cx="-11" cy="-11" r="5"/><circle cx="11" cy="-11" r="5"/><circle r="5" fill="#a8142a"/><circle cx="-11" cy="11" r="5"/><circle cx="11" cy="11" r="5"/></g><text y="76">Bank</text></g></a>
+<a href="#veriguard" class="pl" data-r="290" data-a="205" data-w="90"><g transform="translate(87 227)"><circle r="46" fill="#3f7d99"/><path d="M0-28L24-19V2C24 17 12 25 0 30-12 25-24 17-24 2V-19Z" fill="#fff"/><path d="M-11 1l8 9L12-9" fill="none" stroke="#1f9d7a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text y="76">VeriGuard Pro</text></g></a>
+<a href="#leadership" class="pl" data-r="225" data-a="10" data-w="96"><g transform="translate(572 389)"><circle r="44" fill="#fff"/><path d="M0-31L27-15V15L0 31-27 15V-15Z" fill="none" stroke="#9cc9e4" stroke-width="3"/><path d="M0-27L17-9 20 11 0 18-22 12-12-7Z" fill="#0ea5e9" stroke="#0a2a2b" stroke-width="4" stroke-linejoin="round"/><text y="74">Leadership Lab</text></g></a>
+<a href="#doublets" class="pl" data-r="290" data-a="-50" data-w="96"><g transform="translate(536 128)"><circle r="56" fill="#0a1f20" stroke="#4fd8c4" stroke-width="4"/><rect x="-32" y="-32" width="38" height="38" rx="9" fill="#4fd8c4"/><rect x="-6" y="-6" width="38" height="38" rx="9" fill="#ffc844"/><text y="86">Daily Doublets</text></g></a>
+<a href="#sim" class="pl" data-r="290" data-a="150" data-w="112"><g transform="translate(99 495)"><circle r="50" fill="#f7f3e6"/><path d="M-24 18C-38 4 -28 -22 -8 -20S8 0 20 -14 34 14 14 20-12 28-24 18Z" fill="none" stroke="#c4303a" stroke-width="9" stroke-linejoin="round"/><path d="M-13 -27v14" stroke="#0a2a2b" stroke-width="5"/><text x="14" y="80">Sim Racing Setups</text></g></a>
+</svg></div></div></header>
+
+<main>
+<style>
+.band{padding-block:clamp(60px,8vw,104px)}.band .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,88px);align-items:center}
+.band p{margin-top:18px}.band .row{margin-top:26px}.fact{margin-top:22px;border-top:1px solid;border-color:color-mix(in srgb,currentColor 30%,transparent)}
+.fact li{padding:9px 0;border-bottom:1px solid;border-color:inherit}.fact b{font-weight:600}
+@media(max-width:860px){.band .g{grid-template-columns:minmax(0,1fr)}.tbl{order:2}}
+#doublets{background:#0e1a1b;color:#eaf6f4}
+.lad{display:grid;gap:9px;justify-content:center;padding:clamp(20px,4vw,38px);background:#16292b;border-radius:22px}
+.lad div{display:flex;gap:9px}.lad i{font:700 clamp(22px,3vw,30px)/1 Unbounded,sans-serif;width:clamp(56px,7vw,74px);aspect-ratio:1;display:grid;place-items:center;border-radius:14px;background:#0e1a1b;border:2px solid #294446}
+.lad .n{background:#4fd8c4;border-color:#4fd8c4;color:#0e1a1b}.lad div:last-child i{border-color:#ffc844}.lad p{margin:8px 0 0;font-size:15px;text-align:center;color:#a9c6c3}
+</style>
+<section class="band" id="doublets"><div class="w g" ><div id="projects">
+<h2>Daily Doublets</h2>
+<p>A daily word ladder: change one letter at a time, and every step has to be a real word. Four new puzzles a day, from easy to legendary. I build it with my partner Matt at Manley Studios.</p>
+<ul class="fact"><li><b>iPhone app</b>, native and live on the App Store</li><li><b>Android app</b>, native and live on Google Play</li><li><b>Website</b>, with a practice puzzle you can play in the browser</li></ul>
+<div class="row"><a class="btn" style="background:#4fd8c4;border-color:#4fd8c4;color:#0e1a1b" href="https://www.doublets.fun/">Visit doublets.fun</a><a class="btn" href="https://apps.apple.com/us/app/daily-doublet/id6736665028">App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.msab.dailydoublet">Google Play</a></div>
+</div>
+<div class="lad" role="img" aria-label="A solved ladder: COLD, CORD, WORD, WARD, WARM"><div><i>C</i><i>O</i><i>L</i><i>D</i></div><div><i>C</i><i>O</i><i class="n">R</i><i>D</i></div><div><i class="n">W</i><i>O</i><i>R</i><i>D</i></div><div><i>W</i><i class="n">A</i><i>R</i><i>D</i></div><div><i>W</i><i>A</i><i>R</i><i class="n">M</i></div><p>COLD to WARM in four steps</p></div>
+</div></section>
+
+<style>
+#bank{background:#a8142a;color:#fff}
+.tbl{background:#7d0b1d;border-radius:22px;padding:clamp(20px,4vw,36px);text-align:center}
+.dice{display:flex;justify-content:center;gap:20px;margin:6px 0 18px}
+.die{width:92px;aspect-ratio:1;border-radius:20px;background:#fff;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:14px;place-items:center;transform:rotate(-7deg)}
+.die+.die{background:#ffd23f;transform:rotate(8deg)}.die i{width:16px;aspect-ratio:1;border-radius:50%}.die .p{background:#2b0409}
+.pot{font:700 58px/1 Unbounded,sans-serif;font-variant-numeric:tabular-nums}.tbl p{margin:8px auto 0;min-height:3.1em}.tbl .row{justify-content:center;margin-top:12px}
+.tbl button:disabled{opacity:.45;cursor:not-allowed}.tbl small{display:block;margin-top:16px;font-size:15px}
+</style>
+<section class="band" id="bank"><div class="w g">
+<div class="tbl" aria-label="Playable round of Bank">
+<div class="dice" aria-hidden="true"><div class="die"></div><div class="die"></div></div>
+<div class="pot" id="pot">0</div>
+<p id="say" role="status">Points in the pot. The first three rolls are safe.</p>
+<div class="row"><button class="btn" id="roll" style="background:#ffd23f;border-color:#ffd23f;color:#2b0409">Roll the dice</button><button class="btn" id="bk" disabled>Bank it</button></div>
+<small>Your best bank: <b id="best">0</b></small></div>
+<div><h2>Bank</h2>
+<p>The push-your-luck dice game, run from everyone’s own phone. Build the pot together and bank before somebody rolls a 7. Try a solo round here, then start a real one with friends.</p>
+<ul class="fact"><li><b>Nothing to install.</b> No app and no account; people join with a code</li><li><b>Phone to phone.</b> The host’s phone runs the game over WebRTC, with no game server behind it</li><li><b>Real dice.</b> Roll at the table and the app keeps score</li></ul>
+<div class="row"><a class="btn" style="background:#fff;border-color:#fff;color:#7d0b1d" href="https://astro-bytes.github.io/bank/">Play Bank</a><a class="btn" href="https://github.com/astro-bytes/bank">See the code</a></div></div>
+</div></section>
+
+<style>
+#sim{background:#f7f3e6;color:#1e2226}
+.sheet{background:#1e2a31;color:#f7f3e6;border-radius:22px;padding:clamp(20px,3.6vw,34px)}
+.sheet svg{display:block;width:100%;max-height:210px;margin-bottom:14px}
+.sheet dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;align-items:center}.sheet dt{color:#c3cdd1}.sheet dd{margin:0;text-align:right;font-weight:600}
+.bar{height:10px;border-radius:9px;background:#45545c;overflow:hidden}.bar i{display:block;height:100%;background:#ef5a5f}.sheet p{font-size:14px;color:#c3cdd1;margin-top:16px}
+</style>
+<section class="band" id="sim"><div class="w g"><div>
+<h2>Sim Racing Setups</h2>
+<p>An iPhone app for sim racers who are tired of losing their best setup. Save it, compare it, and know which wheel, weather and lap time went with it.</p>
+<ul class="fact"><li><b>Setups by event:</b> time trial, qualifying and race day</li><li><b>Full context:</b> controller, conditions and lap times on every entry</li><li><b>Supports</b> F1 2024 and F1 2025, free on the App Store</li></ul>
+<div class="row"><a class="btn" style="background:#c4303a;border-color:#c4303a;color:#fff" href="https://apps.apple.com/us/app/sim-racing-setups/id6751180941">Get it on the App Store</a></div></div>
+<div class="sheet"><svg viewBox="0 0 420 200" aria-hidden="true"><path id="trk" d="M60 150C20 110 40 50 100 48S180 96 220 70 300 14 350 44 392 120 340 132 262 118 232 146 110 196 60 150Z" fill="none" stroke="#45545c" stroke-width="20" stroke-linejoin="round"/><path d="M60 150C20 110 40 50 100 48S180 96 220 70 300 14 350 44 392 120 340 132 262 118 232 146 110 196 60 150Z" fill="none" stroke="#f7f3e6" stroke-width="3" stroke-dasharray="9 9"/><path d="M140 157v28" stroke="#ef5a5f" stroke-width="7"/></svg>
+<dl><dt>Event</dt><dd>Qualifying</dd><dt>Conditions</dt><dd>Dry</dd><dt>Hardware</dt><dd>Wheel</dd><dt>Front wing</dt><dd><div class="bar"><i style="width:64%"></i></div></dd><dt>Rear wing</dt><dd><div class="bar"><i style="width:48%"></i></div></dd><dt>Best lap</dt><dd>1:21.408</dd></dl><p>Illustration with sample values, not an app screenshot.</p></div>
+</div></section>
+
+<style>
+#leadership{background:#0ea5e9;color:#0a2a2b}.rad{background:#fff;border-radius:22px;padding:clamp(18px,3vw,30px);text-align:center}.rad svg{display:block;width:100%;max-height:330px}.rad p{margin:10px auto 0;font-size:14px}
+@media(max-width:860px){.rad{order:2}}
+</style>
+<section class="band" id="leadership"><div class="w g">
+<div class="rad"><svg viewBox="0 0 400 360" aria-hidden="true"><g fill="none" stroke="#b9dcee" stroke-width="2"><polygon points="200,30 330,105 330,255 200,330 70,255 70,105"/><polygon points="200,80 287,130 287,230 200,280 113,230 113,130"/><polygon points="200,130 243,155 243,205 200,230 157,205 157,155"/><path d="M200 180L200 30M200 180L330 105M200 180L330 255M200 180L200 330M200 180L70 255M200 180L70 105"/></g><polygon points="200,45 280,134 302,239 200,252 89,244 127,138" fill="#0ea5e9" fill-opacity=".75" stroke="#0a2a2b" stroke-width="5" stroke-linejoin="round"/></svg><p>Illustration of a leadership profile, not real results.</p></div>
+<div><h2>Leadership Lab</h2>
+<p>A web assessment that shows people where they lead well and where they can grow, while helping researchers understand leadership better. I built it in partnership with Manley Studios.</p>
+<ul class="fact"><li><b>Quick:</b> most people finish in 10 to 15 minutes</li><li><b>Private:</b> only the participant and the researchers see results</li><li><b>Built for research:</b> every response adds to the study</li></ul>
+<div class="row"><a class="btn" style="background:#0a2a2b;border-color:#0a2a2b;color:#fff" href="https://www.leadershiplab.online/">Visit Leadership Lab</a></div></div>
+</div></section>
+
+<style>
+#veriguard{background:#2f5d73;color:#fff}.yard{background:#fff;color:#1d2a31;border-radius:22px;padding:clamp(20px,3.4vw,32px)}.yard svg{display:block;width:100%;max-height:210px;margin-bottom:16px}
+.yard li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #d5dee3}.yard b{color:#1d6b4a}.yard b.no{color:#8a1748}.yard p{font-size:14px;margin-top:12px}
+</style>
+<section class="band" id="veriguard"><div class="w g"><div>
+<h2>VeriGuard Pro</h2>
+<p>A risk platform for heavy equipment rental yards. The counter can check who’s renting and see past incidents before handing over the keys. Built in partnership with Manley Studios.</p>
+<ul class="fact"><li><b>Identity checks by phone,</b> right at the rental counter</li><li><b>One incident history</b> the whole team can see, across every shift</li><li><b>Opt-in sharing</b> between verified rental businesses</li></ul>
+<div class="row"><a class="btn" style="background:#fff;border-color:#fff;color:#1d3c4b" href="https://equipment.veriguard.pro/">Visit VeriGuard Pro</a></div></div>
+<div class="yard"><svg viewBox="0 0 420 200" aria-hidden="true"><path d="M10 184H410" stroke="#c9b48a" stroke-width="8"/><path d="M196 118L120 146 84 140" fill="none" stroke="#1d2a31" stroke-width="13" stroke-linejoin="round"/><path d="M92 112L84 176H28C44 166 52 146 52 122Z" fill="#5f8ea3"/><path d="M190 98H352Q366 98 366 112V146H190Z" fill="#ffb727"/><path d="M212 30H288L300 98H212Z" fill="#ffb727"/><path d="M224 42H278L287 92H224Z" fill="#cfe6f0"/><path d="M330 98V66" stroke="#1d2a31" stroke-width="9"/><g fill="#1d2a31"><circle cx="212" cy="146" r="36"/><circle cx="334" cy="146" r="36"/></g><g fill="#ffb727"><circle cx="212" cy="146" r="14"/><circle cx="334" cy="146" r="14"/></g></svg>
+<ul><li>Identity check <b>Verified</b></li><li>Past incidents <b class="no">1 on record</b></li><li>Decision <span>Yours to make</span></li></ul><p>Illustration with sample values, not a product screenshot.</p></div>
+</div></section>
+
+<style>
+#astroject{background:#ffc23d;color:#0a2a2b}@media(max-width:860px){#astroject pre{order:2}}
+pre{margin:0;background:#0a2a2b;color:#f3faf7;border-radius:22px;padding:clamp(18px,3vw,30px);font:14px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;tab-size:2}
+pre em{font-style:normal;color:#ffc23d}pre s{text-decoration:none;color:#9ed8c8}
+</style>
+<section class="band" id="astroject"><div class="w g">
+<pre tabindex="0" aria-label="Astroject code example"><code><em>let</em> container = AsyncContainer()
+
+<s>// Describe how things are built</s>
+<em>try</em> container.register(Dependency.self) {
+  ConcreteDependency()
+}.asSingleton()
+
+<em>try</em> container.register(ViewModel.self) { resolver <em>in</em>
+  <em>let</em> dependency = <em>try await</em>
+    resolver.resolve(Dependency.self)
+  <em>return</em> ViewModel(dependency)
+}
+
+<s>// Ask for one, fully assembled</s>
+<em>let</em> model = <em>try await</em>
+  container.resolve(ViewModel.self)</code></pre>
+<div><h2>Astroject</h2>
+<p>My open source dependency injection framework for Swift. It wires an app’s objects together so features stay modular and easy to test, and it was designed around async/await and Swift 6.</p>
+<ul class="fact"><li><b>Every Apple platform:</b> iOS, macOS, tvOS, watchOS and visionOS</li><li><b>Five instance scopes,</b> from singleton to per-graph</li><li><b>Catches mistakes early,</b> including circular dependencies</li><li><b>MIT licensed</b> and open to contributors</li></ul>
+<div class="row"><a class="btn" style="background:#0a2a2b;border-color:#0a2a2b;color:#fff" href="https://github.com/astro-bytes/Astroject">View on GitHub</a><a class="btn" href="https://swiftpackageindex.com/astro-bytes/Astroject">Swift Package Index</a></div></div>
+</div></section>
+
+<style>
+.more li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:6px 32px;padding:22px 0;border-bottom:1px solid var(--line)}.more{margin-top:34px;border-top:1px solid var(--line)}
+@media(max-width:700px){.more li{grid-template-columns:minmax(0,1fr)}}
+.str{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 48px;margin-top:48px}.str p{margin-top:10px}.str svg{width:64px;height:64px;display:block;margin-bottom:16px}
+@media(max-width:960px){.str{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.str{grid-template-columns:minmax(0,1fr);gap:34px}}
+</style>
+<section style="padding-bottom:0"><div class="w"><h2>Also in orbit</h2><ul class="more">
+<li><h3><a href="https://github.com/byui-formula-hybrid/Core">BYU-Idaho Formula Hybrid</a></h3><p>Core software for a student-built hybrid race car: battery, pedals, inverter, cooling and dash modules, with tests that run without the car.</p></li>
+<li><h3><a href="https://github.com/astro-bytes/TheDevoApp">The Devo App</a></h3><p><b>In the works.</b> A companion for live devotionals. Tap your darkened screen when a line moves you, then come back later to the quotes, talks and speakers. Native on iPhone and Android, built with a small team.</p></li>
+<li><h3>Mylr</h3><p><b>In the works.</b> Ask me about this one.</p></li>
+<li><h3>PickEm Sports</h3><p>Fantasy sports with a simple twist: stop following the players and follow the teams.</p></li>
+</ul></div></section>
+
+<section id="strengths"><div class="w"><h2>What I’m good at</h2><div class="str">
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="28" height="50" rx="7" fill="#1c9a83"/><rect x="28" y="12" width="28" height="46" rx="7" fill="#8fd3c1"/></svg><h3>Native mobile, both platforms</h3><p>Swift and SwiftUI on iPhone, Kotlin and Compose on Android. Daily Doublets ships on both.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 32L12 14M32 32l22-14M32 32l-4 24" stroke="var(--ink)" stroke-width="4"/><circle cx="32" cy="32" r="13" fill="#ffc23d"/><circle cx="12" cy="14" r="8" fill="#1c9a83"/><circle cx="54" cy="18" r="8" fill="#8fd3c1"/><circle cx="28" cy="56" r="7" fill="#4fd8c4"/></svg><h3>Architecture that lasts</h3><p>I care about boundaries, tests and code the next person can read. Astroject came straight out of that.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 46C20 8 44 8 56 46" fill="none" stroke="var(--ink)" stroke-width="4" stroke-dasharray="7 6"/><circle cx="8" cy="46" r="8" fill="#1c9a83"/><path d="M56 34l4 8 8 1-6 6 2 9-8-4-8 4 2-9-6-6 8-1z" transform="translate(-4 -2)" fill="#ffc23d"/></svg><h3>Idea to store shelf</h3><p>Design, build, release, support. My apps are in people’s hands on the App Store, Google Play and the web.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="11" fill="#1c9a83"/><circle cx="32" cy="32" r="25" fill="none" stroke="var(--ink)" stroke-width="3"/><circle cx="32" cy="7" r="7" fill="#8fd3c1"/><circle cx="54" cy="45" r="7" fill="#ffc23d"/><circle cx="10" cy="45" r="7" fill="#4fd8c4"/></svg><h3>Directing AI agents</h3><p>I run several at once with clear plans, guard rails and proof, so going faster doesn’t mean checking less.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="14" width="36" height="36" rx="7" fill="#4fd8c4"/><rect x="24" y="24" width="16" height="16" rx="3" fill="#0a2a2b"/><path d="M22 4v10M32 4v10M42 4v10M22 50v10M32 50v10M42 50v10M4 22h10M4 32h10M4 42h10M50 22h10M50 32h10M50 42h10" stroke="var(--ink)" stroke-width="3.5"/></svg><h3>Range</h3><p>Swift, Kotlin, Objective-C, Dart and Flutter, TypeScript, Node, Python, and embedded C++ for a race car.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 10h38a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H22L10 48V38H6z" fill="#8fd3c1"/><path d="M58 26v22a5 5 0 0 1-5 5h-2v8l-9-8H26a5 5 0 0 1-5-5v-2h28a7 7 0 0 0 7-7V26z" fill="#1c9a83"/></svg><h3>People first</h3><p>I started a business at 16 and hired a team, hold a computer science degree from BYU-Idaho, and speak fluent Brazilian Portuguese.</p></div>
+</div></div></section>
+
+<style>
+#agents{--ink:#fff;color:#fff;background:var(--sky)}.lead{font-size:19px;margin-top:20px}
+.relay{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:1fr 1fr;gap:10px;margin-top:44px}
+.relay li{border-radius:16px;padding:16px;font-weight:600;line-height:1.3;font-size:16px;grid-row:2;background:#fff;color:#0f3d3e}
+.relay b{display:block;font:600 14px/1.2 "Instrument Sans",sans-serif;margin-bottom:8px;opacity:.85}
+.relay .me{grid-row:1;background:var(--sun);color:var(--night)}
+@media(max-width:1000px){.relay{display:flex;flex-direction:column}.relay li{width:86%}.relay .me{align-self:flex-end}}
+.prac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px;margin-top:64px}.prac p{margin-top:8px}
+@media(max-width:760px){.prac{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="agents"><div class="w">
+<h2>How I ship with AI agents</h2>
+<p class="lead">On Daily Doublets, agents plan, build and test alongside me. The speed comes from the system around them: I decide what’s right, they do the legwork, and nothing counts as done until it’s proven.</p>
+<ol class="relay" aria-label="How one feature moves between me and the agents">
+<li class="me" style="grid-column:1"><b>Me</b>Describe the problem and why it matters</li>
+<li style="grid-column:2"><b>Planning agent</b>Read the code, ask hard questions, draft a phased plan</li>
+<li class="me" style="grid-column:3"><b>Me</b>Approve what “done” means before any code</li>
+<li style="grid-column:4"><b>Building agent</b>Build one phase as a small draft pull request</li>
+<li style="grid-column:5"><b>Validating agent</b>Run the app and prove each requirement</li>
+<li class="me" style="grid-column:6"><b>Me</b>Use it, judge the feel, accept or send back</li>
+<li style="grid-column:7"><b>Tracking agent</b>Record what was proven and what’s left</li></ol>
+<div class="prac">
+<div><h3>Agree on “done” first</h3><p>Every task starts with a few plain statements that must be true at the end. I approve them before code is written, so an agent never builds to its own guess.</p></div>
+<div><h3>The builder never grades itself</h3><p>The agent that wrote a change can’t mark it ready. A different one, or I, has to check it against the agreed list.</p></div>
+<div><h3>Turn repeat work into playbooks</h3><p>Planning, building, checking a screen, opening a pull request: each is a short written skill any agent can load, so the tenth run is as careful as the first.</p></div>
+<div><h3>Let scripts enforce the rules</h3><p>Small hooks run on every edit and commit. They stop a badly resolved merge and flag a hard-coded color. A rule a machine checks is one nobody forgets.</p></div>
+<div><h3>Ask for evidence</h3><p>“It should work” isn’t a result. Agents build the app, open it on a simulator or device, and bring back screenshots, logs and test output.</p></div>
+<div><h3>Run in parallel, in small pieces</h3><p>Several agents work at once on small changes stacked in order. One owns the merge order, and those sharing code tell each other what changed.</p></div>
+<div><h3>Write it down once</h3><p>A one-screen rules file sits where every agent reads it first. When something goes wrong, the lesson becomes a rule along with the reason for it.</p></div>
+<div><h3>Keep a list only I can clear</h3><p>Taste, money, accounts and one-way decisions come to me as short, ready-to-act items. Everything else keeps moving.</p></div>
+</div>
+<p style="margin-top:48px;font-size:15px">These are general practices. Daily Doublets’ code, plans and roadmap stay private.</p>
+</div></section>
+
+<section id="join"><div class="w"><h2>Build something with me</h2><ul class="more">
+<li><h3>Contribute to Astroject</h3><div><p>Swift developers of any level are welcome. Pick up an issue, improve the docs, or ask about becoming a maintainer.</p><div class="row" style="margin-top:14px"><a class="btn" href="https://github.com/astro-bytes/Astroject/issues">Open issues</a><a class="btn" href="https://github.com/astro-bytes/Astroject/blob/main/CONTRIBUTING.md">Contributing guide</a></div></div></li>
+<li><h3>Bring me an idea</h3><div><p>Have a game, app or tool you can’t stop thinking about? Tell me what it does and which part you want to build.</p><div class="row" style="margin-top:14px"><a class="btn" href="mailto:porter.mcgary@astrobytes.me?subject=Let%E2%80%99s%20build%20something">Pitch an idea</a></div></div></li>
+<li><h3>Play and report back</h3><div><p>Host a game of Bank, solve today’s Doublets, and tell me what felt off. Good bug reports shape what gets built next.</p><div class="row" style="margin-top:14px"><a class="btn" href="https://github.com/astro-bytes/bank/issues">Report a Bank bug</a></div></div></li>
+</ul></div></section>
+</main>
+
+<style>
+#contact{background:#0f3d3e;color:#fff}
+.mail{display:block;font:700 clamp(19px,4.3vw,46px)/1.2 Unbounded,sans-serif;margin:30px 0 24px;overflow-wrap:anywhere}
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 64px;margin-top:52px}.cg ul{margin-top:12px}.cg li{padding:6px 0}@media(max-width:700px){.cg{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--night);color:#f3faf7;padding-block:28px;font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+</style>
+<section id="contact"><div class="w"><h2>Hire me for contract work</h2>
+<p class="lead">Tell me what you’re making, where it stands and when you need it.</p>
+<a class="mail" href="mailto:porter.mcgary@astrobytes.me?subject=Contract%20work">porter.mcgary@<wbr>astrobytes.me</a>
+<div class="row"><a class="btn hot" href="mailto:porter.mcgary@astrobytes.me?subject=Contract%20work">Email me</a><button class="btn" id="cp">Copy address</button></div>
+<div class="cg"><div><h3>Work with Astrobytes</h3><p style="margin-top:10px">That’s me. One engineer from first call to release, and one person to talk to.</p></div>
+<div><h3>Add Manley Studios</h3><p style="margin-top:10px">Want a bigger team? I partner with Matt at Manley Studios. We made Daily Doublets, Leadership Lab and VeriGuard Pro together. It’s your choice, and you still start with me.</p></div></div>
+<div class="cg"><div><h3>Good reasons to write</h3><ul><li>A new iPhone or Android app</li><li>An existing app that needs features or a cleanup</li><li>A website or browser game</li><li>Bringing AI agents into your team’s workflow</li></ul></div>
+<div><h3>Find me elsewhere</h3><ul><li><a href="https://www.linkedin.com/in/portermcgary/">LinkedIn</a></li><li><a href="https://github.com/astro-bytes">Astrobytes on GitHub</a></li><li><a href="https://github.com/mcgaryp">Porter on GitHub</a></li><li><a href="https://apps.apple.com/us/developer/porter-mcgary/id1612771510">My apps on the App Store</a></li></ul></div></div>
+</div></section>
+<footer><div class="w"><span>© 2026 Astrobytes</span><a href="https://astro-bytes.github.io/legal/privacy/">App privacy policy</a><a href="#top">Back to top</a></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+// Planets: one shared slow turn, so they never collide. Pauses on hover, focus, or off screen.
+const sky=$('sky'),pls=[...sky.querySelectorAll('.pl')];let turn=0,last=0,hold=false,seen=true;
+const place=()=>pls.forEach(p=>{const a=(+p.dataset.a+turn)*Math.PI/180,x=350+p.dataset.r*Math.cos(a),y=350+p.dataset.r*Math.sin(a),w=+p.dataset.w;
+ p.firstElementChild.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+ p.querySelector('text').setAttribute('x',(Math.min(700-w,Math.max(w,x))-x).toFixed(1))});
+const tick=t=>{if(!hold&&seen)turn+=Math.min(50,t-last)*.0016;last=t;if(!hold&&seen)place();requestAnimationFrame(tick)};
+for(const [e,v] of [['pointerover',true],['pointerleave',false],['focusin',true],['focusout',false]])sky.addEventListener(e,()=>hold=v);
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(sky);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(tick);
+
+// Bank, solo: same scoring as the real game
+const P={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]},dice=document.querySelectorAll('.die');
+const face=(d,n)=>d.innerHTML=[...Array(9).keys()].map(i=>`<i class="${P[n].includes(i)?'p':''}"></i>`).join('');
+let pot=0,n=0,best=0;face(dice[0],5);face(dice[1],2);
+const show=m=>{$('pot').textContent=pot;$('say').textContent=m;$('bk').disabled=n<3};
+$('roll').onclick=()=>{const a=1+Math.random()*6|0,b=1+Math.random()*6|0,s=a+b;face(dice[0],a);face(dice[1],b);n++;
+ if(s===7&&n>3){const l=pot;pot=0;n=0;return show(`Seven! The ${l} points are gone. Roll to start again.`)}
+ let m;if(s===7){pot+=70;m='An early 7 is worth 70.'}else if(a===b&&n>3){pot*=2;m='Doubles! The pot doubles.'}else{pot+=s;m=`You rolled ${s}.`}
+ show(m+(n<3?` ${3-n} safe ${n===2?'roll':'rolls'} left.`:' From here, a 7 wipes it out. Bank or roll?'))};
+$('bk').onclick=()=>{const g=pot;best=Math.max(best,g);$('best').textContent=best;pot=0;n=0;show(`Banked ${g} points. Roll to play again.`)};
+
+const copy=async(b,t)=>{const o=b.dataset.o??=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Select the text to copy'}setTimeout(()=>b.textContent=o,1800)};
+$('cp').onclick=e=>copy(e.currentTarget,'porter.mcgary@astrobytes.me');
+}</script></body></html>
