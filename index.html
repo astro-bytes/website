@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Porter McGary | iPhone, Android and Web App Developer | Astrobytes</title>
 <link rel="canonical" href="https://astrobytes.me/">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://astrobytes.me/#site","url":"https://astrobytes.me/","name":"Astrobytes","inLanguage":"en","publisher":{"@id":"https://astrobytes.me/#astrobytes"}},{"@type":"Organization","@id":"https://astrobytes.me/#astrobytes","name":"Astrobytes","url":"https://astrobytes.me/","logo":"https://astrobytes.me/apple-touch-icon.png","founder":{"@id":"https://astrobytes.me/#porter"},"sameAs":["https://github.com/astro-bytes"]},{"@type":"Person","@id":"https://astrobytes.me/#porter","name":"Porter McGary","url":"https://astrobytes.me/","jobTitle":"Software engineer","worksFor":{"@id":"https://astrobytes.me/#astrobytes"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Brigham Young University-Idaho"},"knowsAbout":["iOS development","Android development","Swift","Kotlin","TypeScript","PostgreSQL","AI agents"],"sameAs":["https://www.linkedin.com/in/portermcgary/","https://github.com/mcgaryp","https://apps.apple.com/us/developer/porter-mcgary/id1612771510"]},{"@type":"ItemList","name":"Projects by Astrobytes","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"CreativeWork","name":"Daily Doublets","url":"https://www.doublets.fun/","creator":[{"@id":"https://astrobytes.me/#astrobytes"},{"@type":"Organization","name":"Manley Studios"}]}},{"@type":"ListItem","position":2,"item":{"@type":"CreativeWork","name":"Bank","url":"https://astro-bytes.github.io/bank/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":3,"item":{"@type":"CreativeWork","name":"Tally Ho Ho","url":"https://astro-bytes.github.io/tally-ho-ho/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":4,"item":{"@type":"CreativeWork","name":"Sketchy Business","url":"https://astro-bytes.github.io/sketchy-business/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":5,"item":{"@type":"CreativeWork","name":"Fishbowl","url":"https://astro-bytes.github.io/fishbowl/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":6,"item":{"@type":"CreativeWork","name":"Bunco","url":"https://astro-bytes.github.io/bunco/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":7,"item":{"@type":"CreativeWork","name":"Track Record","url":"https://astro-bytes.github.io/track-record/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":8,"item":{"@type":"CreativeWork","name":"Roll Call","url":"https://astro-bytes.github.io/roll-call/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":9,"item":{"@type":"CreativeWork","name":"Just a Phase","url":"https://astro-bytes.github.io/just-a-phase/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":10,"item":{"@type":"CreativeWork","name":"Hearts","url":"https://astro-bytes.github.io/hearts/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":11,"item":{"@type":"CreativeWork","name":"Sim Racing Setups","url":"https://apps.apple.com/us/app/sim-racing-setups/id6751180941","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":12,"item":{"@type":"CreativeWork","name":"Leadership Lab","url":"https://www.leadershiplab.online/","creator":[{"@id":"https://astrobytes.me/#astrobytes"},{"@type":"Organization","name":"Manley Studios"}]}},{"@type":"ListItem","position":13,"item":{"@type":"CreativeWork","name":"VeriGuard Pro","url":"https://equipment.veriguard.pro/","creator":[{"@id":"https://astrobytes.me/#astrobytes"},{"@type":"Organization","name":"Manley Studios"}]}},{"@type":"ListItem","position":14,"item":{"@type":"CreativeWork","name":"Astroject","url":"https://github.com/astro-bytes/Astroject","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":15,"item":{"@type":"CreativeWork","name":"Bragging Rights","url":"https://astro-bytes.github.io/bragging-rights/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}},{"@type":"ListItem","position":16,"item":{"@type":"CreativeWork","name":"Round Up","url":"https://astro-bytes.github.io/round-up/","creator":{"@id":"https://astrobytes.me/#astrobytes"}}}]}]}</script>
@@ -14,16 +14,22 @@
 <meta property="og:image" content="https://astrobytes.me/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f3d3e">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Astrobytes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--sky:#0f3d3e;--ink:light-dark(#0f3d3e,#f3faf7);--paper:light-dark(#fff,#071d1e);--line:light-dark(#0f3d3e33,#f3faf733);--star:#d6f2e6;--sun:#f4d35e;--night:#0a2a2b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:24px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:calc(24px + env(safe-area-inset-top,0px));background:var(--sky)}
+/* Keeps the phone's status bar on green when the site is opened from the Home Screen */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:9}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Unbounded,"Instrument Sans",sans-serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
 h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:19px;font-weight:600;line-height:1.25}
 p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}ul,ol{list-style:none;margin:0;padding:0}
-.w{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+.w{max-width:1240px;margin:auto;padding-inline:max(clamp(18px,4vw,48px),env(safe-area-inset-left,0px)) max(clamp(18px,4vw,48px),env(safe-area-inset-right,0px))}
 section{padding-block:clamp(64px,9vw,116px)}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:99px;border:2px solid currentColor;background:none;color:inherit;font:600 16px/1.2 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer}
 .btn.hot{background:var(--sun);border-color:var(--sun);color:var(--night)}
@@ -67,7 +73,7 @@ section{padding-block:clamp(64px,9vw,116px)}
 </svg>
 
 <style>
-.hero{--ink:#fff;color:#fff;background:var(--sky);padding:0 0 clamp(32px,5vw,64px)}
+.hero{--ink:#fff;color:#fff;background:var(--sky);padding:env(safe-area-inset-top,0px) 0 clamp(32px,5vw,64px)}
 nav{display:flex;align-items:center;justify-content:space-between;gap:8px 28px;flex-wrap:wrap;padding-block:18px}
 nav a{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
 nav a:hover{text-decoration:underline}
@@ -345,7 +351,7 @@ pre em{font-style:normal;color:#ffc23d}pre s{text-decoration:none;color:#9ed8c8}
 #contact{background:#0f3d3e;color:#fff}
 .mail{display:block;font:700 clamp(19px,4.3vw,46px)/1.2 Unbounded,sans-serif;margin:30px 0 24px;overflow-wrap:anywhere}
 .cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 64px;margin-top:52px}.cg ul{margin-top:12px}.cg li{padding:6px 0}@media(max-width:700px){.cg{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--night);color:#f3faf7;padding-block:28px;font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer{background:var(--night);color:#f3faf7;padding-block:28px calc(28px + env(safe-area-inset-bottom,0px));font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 </style>
 <section id="contact"><div class="w"><h2>Hire me for contract work</h2>
 <p class="lead">Tell me what you’re making, where it stands and when you need it.</p>
