@@ -132,7 +132,7 @@ nav ul{display:flex;flex-wrap:wrap;gap:0 24px}
 </style>
 <section class="band" id="doublets"><div class="w g" ><div id="projects">
 <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-doublets"/></svg><h2>Daily Doublets</h2>
-<p>A daily word ladder: change one letter at a time, and every step has to be a real word. Four new puzzles a day, from easy to legendary. I build it with my partner Matt at Manley Studios.</p>
+<p>A daily word ladder: change one letter at a time, and every step has to be a real word. Four new puzzles a day, from easy to legendary. Built in partnership with Manley Studios.</p>
 <ul class="fact"><li><b>iPhone app</b>, native and live on the App Store</li><li><b>Android app</b>, native and live on Google Play</li><li><b>Website</b>, with a practice puzzle you can play in the browser</li></ul>
 <div class="row"><a class="btn" style="background:#4fd8c4;border-color:#4fd8c4;color:#0e1a1b" href="https://www.doublets.fun/">Visit doublets.fun</a><a class="btn" href="https://apps.apple.com/us/app/daily-doublet/id6736665028">App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.msab.dailydoublet">Google Play</a></div>
 </div>
@@ -188,30 +188,14 @@ nav ul{display:flex;flex-wrap:wrap;gap:0 24px}
 </div></section>
 
 <style>
-#astroject{background:#ffc23d;color:#0a2a2b}@media(max-width:860px){#astroject pre{order:2}}
+#astroject{background:#ffc23d;color:#0a2a2b}
 pre{margin:0;background:#0a2a2b;color:#f3faf7;border-radius:22px;padding:clamp(18px,3vw,30px);font:14px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;tab-size:2}
 pre em{font-style:normal;color:#ffc23d}pre s{text-decoration:none;color:#9ed8c8}
 </style>
-<section class="band" id="astroject"><div class="w g flip">
-<pre tabindex="0" aria-label="Astroject code example"><code><em>let</em> container = AsyncContainer()
-
-<s>// Describe how things are built</s>
-<em>try</em> container.register(Dependency.self) {
-  ConcreteDependency()
-}.asSingleton()
-
-<em>try</em> container.register(ViewModel.self) { resolver <em>in</em>
-  <em>let</em> dependency = <em>try await</em>
-    resolver.resolve(Dependency.self)
-  <em>return</em> ViewModel(dependency)
-}
-
-<s>// Ask for one, fully assembled</s>
-<em>let</em> model = <em>try await</em>
-  container.resolve(ViewModel.self)</code></pre>
+<section class="band" id="astroject"><div class="w g">
 <div><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-astroject"/></svg><h2>Astroject</h2>
-<p>My open source dependency injection framework for Swift. It wires an app’s objects together so features stay modular and easy to test, and it was designed around async/await and Swift 6.</p>
-<ul class="fact"><li><b>Every Apple platform:</b> iOS, macOS, tvOS, watchOS and visionOS</li><li><b>Five instance scopes,</b> from singleton to per-graph</li><li><b>Catches mistakes early,</b> including circular dependencies</li><li><b>MIT licensed</b> and open to contributors</li></ul>
+<p>My open source dependency injection framework for Swift. It wires an app’s objects together so features stay modular and easy to test, and it was designed around async/await and Swift 6.</p></div>
+<div><ul class="fact" style="margin-top:0"><li><b>Every Apple platform:</b> iOS, macOS, tvOS, watchOS and visionOS</li><li><b>Five instance scopes,</b> from singleton to per-graph</li><li><b>Catches mistakes early,</b> including circular dependencies</li><li><b>MIT licensed</b> and open to contributors</li></ul>
 <div class="row"><a class="btn" style="background:#0a2a2b;border-color:#0a2a2b;color:#fff" href="https://github.com/astro-bytes/Astroject">View on GitHub</a><a class="btn" href="https://swiftpackageindex.com/astro-bytes/Astroject">Swift Package Index</a></div></div>
 </div></section>
 
@@ -223,15 +207,13 @@ pre em{font-style:normal;color:#ffc23d}pre s{text-decoration:none;color:#9ed8c8}
 </style>
 <section style="padding-bottom:0"><div class="w"><h2>Also in orbit</h2><ul class="more">
 <li><h3><a href="https://github.com/byui-formula-hybrid/Core">BYU-Idaho Formula Hybrid</a></h3><p>Core software for a student-built hybrid race car: battery, pedals, inverter, cooling and dash modules, with tests that run without the car.</p></li>
-<li><h3><a href="https://github.com/astro-bytes/TheDevoApp">The Devo App</a></h3><p><b>In the works.</b> A companion for live devotionals. Tap your darkened screen when a line moves you, then come back later to the quotes, talks and speakers. Native on iPhone and Android with a Postgres backend, built with a small team.</p></li>
-<li><h3>Mylr</h3><p><b>In the works.</b> Ask me about this one.</p></li>
-<li><h3>PickEm Sports</h3><p>Fantasy sports with a simple twist: stop following the players and follow the teams.</p></li>
+<li><h3><a href="https://github.com/astro-bytes/TheDevoApp">The Devo App</a></h3><p><b>In the works.</b> A companion app for live devotionals.</p></li>
 </ul></div></section>
 
 <section id="strengths"><div class="w"><h2>What I’m good at</h2><div class="str">
 <div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="28" height="50" rx="7" fill="#1c9a83"/><rect x="28" y="12" width="28" height="46" rx="7" fill="#8fd3c1"/></svg><h3>Native mobile, idea to store</h3><p>Swift and SwiftUI on iPhone, Kotlin and Compose on Android. I design, build, release and support, and Daily Doublets ships on both.</p></div>
 <div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 32L12 14M32 32l22-14M32 32l-4 24" stroke="var(--ink)" stroke-width="4"/><circle cx="32" cy="32" r="13" fill="#ffc23d"/><circle cx="12" cy="14" r="8" fill="#1c9a83"/><circle cx="54" cy="18" r="8" fill="#8fd3c1"/><circle cx="28" cy="56" r="7" fill="#4fd8c4"/></svg><h3>Architecture that lasts</h3><p>I care about boundaries, tests and code the next person can read. Astroject came straight out of that.</p></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="15" rx="5" fill="#1c9a83"/><rect x="6" y="25" width="52" height="15" rx="5" fill="#ffc23d"/><rect x="6" y="44" width="52" height="15" rx="5" fill="#8fd3c1"/><g fill="#0a2a2b"><circle cx="15" cy="13.500" r="3"/><circle cx="15" cy="32.500" r="3"/><circle cx="15" cy="51.500" r="3"/></g></svg><h3>Backend services</h3><p>TypeScript services and Postgres databases, with access rules and automated tests. One of my services runs behind Daily Doublets.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="15" rx="5" fill="#1c9a83"/><rect x="6" y="25" width="52" height="15" rx="5" fill="#ffc23d"/><rect x="6" y="44" width="52" height="15" rx="5" fill="#8fd3c1"/><g fill="#0a2a2b"><circle cx="15" cy="13.500" r="3"/><circle cx="15" cy="32.500" r="3"/><circle cx="15" cy="51.500" r="3"/></g></svg><h3>Backend services</h3><p>TypeScript services and Postgres databases, with access rules and automated tests.</p></div>
 <div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="11" fill="#1c9a83"/><circle cx="32" cy="32" r="25" fill="none" stroke="var(--ink)" stroke-width="3"/><circle cx="32" cy="7" r="7" fill="#8fd3c1"/><circle cx="54" cy="45" r="7" fill="#ffc23d"/><circle cx="10" cy="45" r="7" fill="#4fd8c4"/></svg><h3>Directing AI agents</h3><p>I run several at once with clear plans, guard rails and proof, so going faster doesn’t mean checking less.</p></div>
 <div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="14" width="36" height="36" rx="7" fill="#4fd8c4"/><rect x="24" y="24" width="16" height="16" rx="3" fill="#0a2a2b"/><path d="M22 4v10M32 4v10M42 4v10M22 50v10M32 50v10M42 50v10M4 22h10M4 32h10M4 42h10M50 22h10M50 32h10M50 42h10" stroke="var(--ink)" stroke-width="3.5"/></svg><h3>Range</h3><p>Swift, Kotlin, Objective-C, Dart and Flutter, TypeScript, Node, Python, and embedded C++ for a race car.</p></div>
 <div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 10h38a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H22L10 48V38H6z" fill="#8fd3c1"/><path d="M58 26v22a5 5 0 0 1-5 5h-2v8l-9-8H26a5 5 0 0 1-5-5v-2h28a7 7 0 0 0 7-7V26z" fill="#1c9a83"/></svg><h3>People first</h3><p>I started a business at 16 and hired a team, hold a computer science degree from BYU-Idaho, and speak fluent Brazilian Portuguese.</p></div>
@@ -244,7 +226,7 @@ pre em{font-style:normal;color:#ffc23d}pre s{text-decoration:none;color:#9ed8c8}
 .relay b{display:block;font:600 14px/1.2 "Instrument Sans",sans-serif;margin-bottom:8px;opacity:.85}
 .relay .me{grid-row:1;background:var(--sun);color:var(--night)}
 @media(max-width:1000px){.relay{display:flex;flex-direction:column}.relay li{width:86%}.relay .me{align-self:flex-end}}
-.prac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px;margin-top:64px}.prac p{margin-top:8px}
+.prac{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px;margin-top:64px}.prac p{margin-top:8px}
 @media(max-width:760px){.prac{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="agents"><div class="w">
@@ -261,12 +243,7 @@ pre em{font-style:normal;color:#ffc23d}pre s{text-decoration:none;color:#9ed8c8}
 <div class="prac">
 <div><h3>Agree on “done” first</h3><p>Every task starts with a few plain statements that must be true at the end. I approve them before code is written, so an agent never builds to its own guess.</p></div>
 <div><h3>The builder never grades itself</h3><p>The agent that wrote a change can’t mark it ready. A different one, or I, has to check it against the agreed list.</p></div>
-<div><h3>Turn repeat work into playbooks</h3><p>Planning, building, checking a screen, opening a pull request: each is a short written skill any agent can load, so the tenth run is as careful as the first.</p></div>
-<div><h3>Let scripts enforce the rules</h3><p>Small hooks run on every edit and commit. They stop a badly resolved merge and flag a hard-coded color. A rule a machine checks is one nobody forgets.</p></div>
 <div><h3>Ask for evidence</h3><p>“It should work” isn’t a result. Agents build the app, open it on a simulator or device, and bring back screenshots, logs and test output.</p></div>
-<div><h3>Run in parallel, in small pieces</h3><p>Several agents work at once on small changes stacked in order. One owns the merge order, and those sharing code tell each other what changed.</p></div>
-<div><h3>Write it down once</h3><p>A one-screen rules file sits where every agent reads it first. When something goes wrong, the lesson becomes a rule along with the reason for it.</p></div>
-<div><h3>Keep a list only I can clear</h3><p>Taste, money, accounts and one-way decisions come to me as short, ready-to-act items. Everything else keeps moving.</p></div>
 </div>
 <p style="margin-top:48px;font-size:15px">These are general practices. Daily Doublets’ code, plans and roadmap stay private.</p>
 </div></section>
@@ -281,7 +258,7 @@ pre em{font-style:normal;color:#ffc23d}pre s{text-decoration:none;color:#9ed8c8}
 <style>
 #contact{background:#0f3d3e;color:#fff}
 .mail{display:block;font:700 clamp(19px,4.3vw,46px)/1.2 Unbounded,sans-serif;margin:30px 0 24px;overflow-wrap:anywhere}
-.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 64px;margin-top:52px}.cg ul{margin-top:12px}.cg li{padding:6px 0}@media(max-width:700px){.cg{grid-template-columns:minmax(0,1fr)}}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 56px;margin-top:52px}.cg ul{margin-top:12px}.cg li{padding:6px 0}@media(max-width:700px){.cg{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--night);color:#f3faf7;padding-block:28px calc(28px + env(safe-area-inset-bottom,0px));font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 </style>
 <section id="contact"><div class="w"><h2>Hire me for contract work</h2>
@@ -289,8 +266,7 @@ footer{background:var(--night);color:#f3faf7;padding-block:28px calc(28px + env(
 <a class="mail" href="mailto:porter.mcgary@astrobytes.me?subject=Contract%20work">porter.mcgary@<wbr>astrobytes.me</a>
 <div class="row"><a class="btn hot" href="mailto:porter.mcgary@astrobytes.me?subject=Contract%20work">Email me</a><button class="btn" id="cp">Copy address</button></div>
 <div class="cg"><div><h3>Work with Astrobytes</h3><p style="margin-top:10px">That’s me. One engineer from first call to release, and one person to talk to.</p></div>
-<div><h3>Add Manley Studios</h3><p style="margin-top:10px">Want a bigger team? I partner with Matt at Manley Studios. We made Daily Doublets, Leadership Lab and VeriGuard Pro together. It’s your choice, and you still start with me.</p></div></div>
-<div class="cg"><div><h3>Good reasons to write</h3><ul><li>A new iPhone or Android app</li><li>An existing app that needs features or a cleanup</li><li>A backend, API or database for your product</li><li>A website or browser game</li><li>Bringing AI agents into your team’s workflow</li></ul></div>
+<div><h3>Add Manley Studios</h3><p style="margin-top:10px">Want a bigger team? I partner with Manley Studios. We made Daily Doublets, Leadership Lab and VeriGuard Pro together. It’s your choice, and you still start with me.</p></div>
 <div><h3>Find me elsewhere</h3><ul><li><a href="https://www.linkedin.com/in/portermcgary/">LinkedIn</a></li><li><a href="https://github.com/astro-bytes">Astrobytes on GitHub</a></li><li><a href="https://github.com/mcgaryp">Porter on GitHub</a></li><li><a href="https://apps.apple.com/us/developer/porter-mcgary/id1612771510">My apps on the App Store</a></li></ul></div></div>
 </div></section>
 <footer><div class="w"><span>© 2026 Astrobytes</span><a href="https://astro-bytes.github.io/legal/privacy/">App privacy policy</a><a href="#top">Back to top</a></div></footer>
